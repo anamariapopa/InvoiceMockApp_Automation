@@ -88,7 +88,7 @@
       <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="InvoiceFlow_Login" sap:VirtualizedContainerService.HintSize="1750,1658.5000000000002" sap2010:WorkflowViewState.IdRef="Sequence_2">
+  <Sequence DisplayName="InvoiceFlow_Login" sap:VirtualizedContainerService.HintSize="1750,1678.5" sap2010:WorkflowViewState.IdRef="Sequence_2">
     <Sequence.Variables>
       <Variable x:TypeArguments="x:String" Name="username" />
       <Variable x:TypeArguments="ss:SecureString" Name="password" />
@@ -106,24 +106,24 @@
         <OutArgument x:TypeArguments="x:String" x:Key="out_username">[username]</OutArgument>
       </ui:InvokeWorkflowFile.Arguments>
     </ui:InvokeWorkflowFile>
-    <ui:BrowserScope Browser="{x:Null}" SearchScope="{x:Null}" TimeoutMS="{x:Null}" UiBrowser="{x:Null}" BrowserType="Chrome" DisplayName="Attach Browser 'chrome.exe  InvoiceFlow'" sap:VirtualizedContainerService.HintSize="1750,1115.5" sap2010:WorkflowViewState.IdRef="BrowserScope_1" InformativeScreenshot="aa86b68ed27ad91558c8e6e9282ea2ef" Selector="&lt;html app='chrome.exe' title='InvoiceFlow' /&gt;">
+    <ui:BrowserScope Browser="{x:Null}" SearchScope="{x:Null}" TimeoutMS="{x:Null}" UiBrowser="{x:Null}" BrowserType="Chrome" DisplayName="Attach Browser - InvoiceFlow" sap:VirtualizedContainerService.HintSize="1750,1135.5" sap2010:WorkflowViewState.IdRef="BrowserScope_1" InformativeScreenshot="aa86b68ed27ad91558c8e6e9282ea2ef" Selector="&lt;html app='chrome.exe' title='InvoiceFlow' /&gt;">
       <ui:BrowserScope.Body>
         <ActivityAction x:TypeArguments="x:Object">
           <ActivityAction.Argument>
             <DelegateInArgument x:TypeArguments="x:Object" Name="ContextTarget" />
           </ActivityAction.Argument>
-          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="1716,936.5" sap2010:WorkflowViewState.IdRef="Sequence_3">
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="1716,956.5" sap2010:WorkflowViewState.IdRef="Sequence_3">
             <sap:WorkflowViewStateService.ViewState>
               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
-            <Pick DisplayName="Pick - Try To Login" sap:VirtualizedContainerService.HintSize="1682,876.5" sap2010:WorkflowViewState.IdRef="Pick_1">
-              <PickBranch DisplayName="PickBranch - Not Signed In" sap:VirtualizedContainerService.HintSize="740,806.5" sap2010:WorkflowViewState.IdRef="PickBranch_1">
+            <Pick DisplayName="Pick - Try To Login" sap:VirtualizedContainerService.HintSize="1682,896.5" sap2010:WorkflowViewState.IdRef="Pick_1">
+              <PickBranch DisplayName="PickBranch - Not Signed In" sap:VirtualizedContainerService.HintSize="740,826.5" sap2010:WorkflowViewState.IdRef="PickBranch_1">
                 <PickBranch.Trigger>
-                  <ui:WaitUiElementAppear FoundElement="{x:Null}" WaitActive="{x:Null}" WaitVisible="{x:Null}" DisplayName="Find Element - Sign In Text" sap:VirtualizedContainerService.HintSize="650,87" sap2010:WorkflowViewState.IdRef="WaitUiElementAppear_1">
+                  <ui:WaitUiElementAppear FoundElement="{x:Null}" WaitActive="{x:Null}" WaitVisible="{x:Null}" DisplayName="Find Element - Sign In Text" sap:VirtualizedContainerService.HintSize="650,107" sap2010:WorkflowViewState.IdRef="WaitUiElementAppear_1">
                     <ui:WaitUiElementAppear.Target>
-                      <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="7ccef43e-9afd-42a8-816a-c16e951bf17b" Selector="&lt;webctrl tag='H1' innertext='Sign in' /&gt;" TimeoutMS="10000">
+                      <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="7ccef43e-9afd-42a8-816a-c16e951bf17b" InformativeScreenshot="647f7d341f3442e6a001d891ea40637e" Selector="&lt;webctrl tag='H1' /&gt;" TimeoutMS="10000">
                         <ui:Target.WaitForReady>
                           <InArgument x:TypeArguments="ui:WaitForReady" />
                         </ui:Target.WaitForReady>
@@ -173,7 +173,7 @@
                       </ui:CursorPosition>
                     </ui:Click.CursorPosition>
                     <ui:Click.Target>
-                      <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="a0915db4-ab20-4440-90f6-ff65e17160fb" InformativeScreenshot="d540414a37840d45162ff54298d2755d" Selector="&lt;webctrl tag='BUTTON' innertext='Sign in' /&gt;">
+                      <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="a0915db4-ab20-4440-90f6-ff65e17160fb" InformativeScreenshot="d540414a37840d45162ff54298d2755d" Selector="&lt;webctrl tag='BUTTON' /&gt;">
                         <ui:Target.TimeoutMS>
                           <InArgument x:TypeArguments="x:Int32" />
                         </ui:Target.TimeoutMS>
@@ -185,11 +185,11 @@
                   </ui:Click>
                 </Sequence>
               </PickBranch>
-              <PickBranch DisplayName="PickBranch - Already Signed In" sap:VirtualizedContainerService.HintSize="424,806.5" sap2010:WorkflowViewState.IdRef="PickBranch_2">
+              <PickBranch DisplayName="PickBranch - Already Signed In" sap:VirtualizedContainerService.HintSize="424,826.5" sap2010:WorkflowViewState.IdRef="PickBranch_2">
                 <PickBranch.Trigger>
                   <ui:WaitUiElementAppear FoundElement="{x:Null}" WaitActive="{x:Null}" WaitVisible="{x:Null}" DisplayName="Find Element - Welcome Text" sap:VirtualizedContainerService.HintSize="334,87" sap2010:WorkflowViewState.IdRef="WaitUiElementAppear_2">
                     <ui:WaitUiElementAppear.Target>
-                      <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="a8c9abff-1b11-44a5-b4bf-32bc175baa70" Selector="&lt;webctrl tag='H1' innertext='Welcome*' /&gt;" TimeoutMS="10000">
+                      <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="a8c9abff-1b11-44a5-b4bf-32bc175baa70" Selector="&lt;webctrl tag='H1' /&gt;" TimeoutMS="10000">
                         <ui:Target.WaitForReady>
                           <InArgument x:TypeArguments="ui:WaitForReady" />
                         </ui:Target.WaitForReady>
@@ -199,7 +199,7 @@
                 </PickBranch.Trigger>
                 <ui:LogMessage DisplayName="Log Message - Already Signed In" sap:VirtualizedContainerService.HintSize="334,144" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="Info" Message="[&quot;Already signed in.&quot;]" />
               </PickBranch>
-              <PickBranch DisplayName="PickBranch - Unexpected" sap:VirtualizedContainerService.HintSize="424,806.5" sap2010:WorkflowViewState.IdRef="PickBranch_3">
+              <PickBranch DisplayName="PickBranch - Unexpected" sap:VirtualizedContainerService.HintSize="424,826.5" sap2010:WorkflowViewState.IdRef="PickBranch_3">
                 <PickBranch.Trigger>
                   <Delay DisplayName="Delay - Failed Login" Duration="00:00:09" sap:VirtualizedContainerService.HintSize="334,91.5" sap2010:WorkflowViewState.IdRef="Delay_1" />
                 </PickBranch.Trigger>
