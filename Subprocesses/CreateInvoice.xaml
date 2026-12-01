@@ -289,7 +289,7 @@
                 </ui:CursorPosition>
               </ui:Click.CursorPosition>
               <ui:Click.Target>
-                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="0565a5b4-75ee-429a-8451-af4375ff7bc8" InformativeScreenshot="a704981d66d6888fef8294c38c7bca29" Selector="&lt;webctrl id='submit-button' tag='BUTTON' /&gt;">
+                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="0565a5b4-75ee-429a-8451-af4375ff7bc8" InformativeScreenshot="a704981d66d6888fef8294c38c7bca29" Selector="&lt;webctrl id='btn-submit-invoice' tag='BUTTON' /&gt;">
                   <ui:Target.TimeoutMS>
                     <InArgument x:TypeArguments="x:Int32" />
                   </ui:Target.TimeoutMS>

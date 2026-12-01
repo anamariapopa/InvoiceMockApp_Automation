@@ -46,8 +46,14 @@
   "expressionLanguage": "VisualBasic",
   "entryPoints": [
     {
+      "filePath": "RunOnce.xaml",
+      "uniqueId": "ab54e23a-45f0-4974-8e2f-4d18713f22ab",
+      "input": [],
+      "output": []
+    },
+    {
       "filePath": "Main.xaml",
-      "uniqueId": "2f339568-60af-46c5-b1e7-794e2b931246",
+      "uniqueId": "4376e45c-c540-4a30-afd8-129914d5e167",
       "input": [],
       "output": []
     }
